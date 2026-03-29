@@ -1,0 +1,18 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Toukh Hospital Reports": {
+    "message": "Toukh Hospital Reports",
+    "description": "The label for category Toukh Hospital Reports in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Toukh Hospital Reports.link.generated-index.description": {
+    "message": "In this section, we will present the work we carried out at Toukh Central Hospital regarding low current in terms of installation and operation..",
+    "description": "The generated-index page description for category Toukh Hospital Reports in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Tutorial - Extras": {
+    "message": "Tutorial - Extras",
+    "description": "The label for category Tutorial - Extras in sidebar tutorialSidebar"
+  }
+}
