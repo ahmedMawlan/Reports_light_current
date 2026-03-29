@@ -15,18 +15,18 @@ function HomepageHeader() {
       <div className="container">
         <Heading as="h1" className="hero__title">
           {/* {siteConfig.title} */}
-          <Translate description=''> My Reports </Translate>
+          <Translate description=''>My Reports</Translate>
         </Heading>
         <p className="hero__subtitle">
           {/* {siteConfig.tagline} */}
-          <Translate> Hello from my Reports | Submitted by " Eng: Ahmed Elroby " </Translate>
+          <Translate>Hello from my Reports | Submitted by " Eng: Ahmed Elroby "</Translate>
           </p>
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro"
             style={{padding: '10px 20px'}}>
-            <Translate>Reports here, let's Started ⏱️ </Translate> 
+            <Translate>Reports here, let's Started ⏱️</Translate> 
           </Link>
         </div>
         <div className={styles.buttons}>
@@ -34,7 +34,7 @@ function HomepageHeader() {
             className="button button--secondary button--lg"
             to="/blog"
             style={{margin: '20px'}}>
-            <Translate> Blogs here, let's Started ⏱️ </Translate>
+            <Translate>Blogs here, let's Started ⏱️</Translate>
           </Link>
         </div>
       </div>
@@ -82,9 +82,7 @@ export default function Home() {
                     <Translate description="The homepage message to ask the user to visit my blog">About My Blogs</Translate>
                   </h3>
                   <p>
-                    <Translate>
-                      In this section, I will write some short and simple articles related to the field of Engineering in  Light Current.
-                    </Translate>
+                    <Translate>In this section, I will write some short and simple articles related to the field of Engineering in  Light Current.</Translate>
                   </p>
                 </div>
               </div>

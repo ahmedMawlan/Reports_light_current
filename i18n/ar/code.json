@@ -330,14 +330,13 @@
     "message": "التقارير هنا، لنبدأ ⏱️"
   },
   "My Reports": {
-    "message": "تقاريري",
-    "description": "lsdjfosidjfos sdfsjo  "
+    "message": "تقاريري"
   },
   "Hello from my Reports | Submitted by \" Eng: Ahmed Elroby \"": {
-    "message": "Hello from my Reports | Submitted by \" Eng: Ahmed Elroby \""
+    "message": "مرحبًا من تقاريري | تم تقديمه بواسطة \"المهندس: أحمد الروبي\""
   },
   "Blogs here, let's Started ⏱️": {
-    "message": "Blogs here, let's Started ⏱️"
+    "message": "المدونات هنا، لنبدأ ⏱️"
   },
   "d": {
     "message": "d"
@@ -347,13 +346,13 @@
     "description": "The homepage message to ask the user to visit my blog"
   },
   "In this section, I will explain the reports related to the projects that I manage.": {
-    "message": "In this section, I will explain the reports related to the projects that I manage."
+    "message": "في هذا القسم، سأشرح التقارير المتعلقة بالمشاريع التي أديرها."
   },
   "About My Blogs": {
     "message": "حول مدوناتي",
     "description": "The homepage message to ask the user to visit my blog"
   },
   "In this section, I will write some short and simple articles related to the field of Engineering in Light Current.": {
-    "message": "In this section, I will write some short and simple articles related to the field of Engineering in Light Current."
+    "message": "في هذا القسم، سأكتب بعض المقالات القصيرة والبسيطة المتعلقة بمجال الهندسة في التيار الخفيف."
   }
 }
