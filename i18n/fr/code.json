@@ -327,29 +327,29 @@
     "description": "The title of the tag list page"
   },
   "My Reports": {
-    "message": "My Reports"
+    "message": "Mes rapports"
   },
   "Hello from my Reports | Submitted by \" Eng: Ahmed Elroby \"": {
-    "message": "Hello from my Reports | Submitted by \" Eng: Ahmed Elroby \""
+    "message": "Bonjour depuis mes rapports | Soumis par \"Ingénieur : Ahmed Elroby\""
   },
   "Reports here, let's Started ⏱️": {
-    "message": "Reports here, let's Started ⏱️"
+    "message": "Rapports ici, commençons ⏱️"
   },
   "Blogs here, let's Started ⏱️": {
-    "message": "Blogs here, let's Started ⏱️"
+    "message": "Blogs ici, commençons ⏱️"
   },
   "About My Reports": {
-    "message": "About My Reports",
+    "message": "À propos de mes rapports",
     "description": "The homepage message to ask the user to visit my blog"
   },
   "In this section, I will explain the reports related to the projects that I manage.": {
-    "message": "In this section, I will explain the reports related to the projects that I manage."
+    "message": "Dans cette section, j'expliquerai les rapports liés aux projets que je gère."
   },
   "About My Blogs": {
-    "message": "About My Blogs",
+    "message": "À propos de mes blogs",
     "description": "The homepage message to ask the user to visit my blog"
   },
   "In this section, I will write some short and simple articles related to the field of Engineering in Light Current.": {
-    "message": "In this section, I will write some short and simple articles related to the field of Engineering in Light Current."
+    "message": "Dans cette section, j'écrirai quelques articles courts et simples liés au domaine du génie des courants faibles."
   }
 }

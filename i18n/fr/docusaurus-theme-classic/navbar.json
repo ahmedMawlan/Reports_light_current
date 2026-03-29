@@ -1,22 +1,22 @@
 {
   "title": {
-    "message": "Home",
+    "message": "Page d'accueil",
     "description": "The title in the navbar"
   },
   "logo.alt": {
-    "message": "My Site Logo",
+    "message": "Le logo de mon site",
     "description": "The alt text of navbar logo"
   },
   "item.label.Reports": {
-    "message": "Reports",
+    "message": "Rapports",
     "description": "Navbar item with label Reports"
   },
   "item.label.Blog": {
-    "message": "Blog",
+    "message": "Blogs",
     "description": "Navbar item with label Blog"
   },
   "item.label.Portofolio": {
-    "message": "Portofolio",
+    "message": "Portefeuille",
     "description": "Navbar item with label Portofolio"
   }
 }
