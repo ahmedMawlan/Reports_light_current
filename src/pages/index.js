@@ -6,7 +6,7 @@ import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
 import styless from '../components/HomepageFeatures/styles.module.css';
-import Translate, {translate} from '@docusaurus/Translate';
+import Translate from '@docusaurus/Translate';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
@@ -67,12 +67,11 @@ export default function Home() {
                     <Translate description="The homepage message to ask the user to visit my blog">About My Reports</Translate>
                   </h3>
                   <p>
-                    <Translate >
-                      In this section, I will explain the reports related to the projects that I manage.
-                    </Translate>
+                    <Translate>In this section, I will explain the reports related to the projects that I manage.</Translate>
                   </p>
                 </div>
               </div>
+
               <div className={clsx('col col--4')} style={{margin: 'auto'}}>
                 <div className="text--center">
                   <img className={styless.featureSvg} src='img/blogging.svg' alt="report image" />
@@ -82,12 +81,12 @@ export default function Home() {
                     <Translate description="The homepage message to ask the user to visit my blog">About My Blogs</Translate>
                   </h3>
                   <p>
-                    <Translate>In this section, I will write some short and simple articles related to the field of Engineering in  Light Current.</Translate>
+                    <Translate>In this section, I will write some short and simple articles related to the field of Engineering in Light Current.</Translate>
                   </p>
                 </div>
               </div>
-            </div>
-          </div>
+            </div>  
+          </div>   
         </section>
 
         

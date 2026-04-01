@@ -5,14 +5,14 @@
   },
   "sidebar.tutorialSidebar.category.Toukh Hospital Reports": {
     "message": "تقارير مستشفى طوخ",
-    "description": "The label for category Toukh Hospital Reports in sidebar tutorialSidebar"
+    "description": "The label for category 'Toukh Hospital Reports' in sidebar 'tutorialSidebar'"
   },
   "sidebar.tutorialSidebar.category.Toukh Hospital Reports.link.generated-index.description": {
     "message": "في هذا القسم، سنعرض العمل الذي قمنا به في مستشفى طوخ المركزي فيما يتعلق بالتيار المنخفض من حيث التركيب والتشغيل.",
-    "description": "The generated-index page description for category Toukh Hospital Reports in sidebar tutorialSidebar"
+    "description": "The generated-index page description for category 'Toukh Hospital Reports' in sidebar 'tutorialSidebar'"
   },
   "sidebar.tutorialSidebar.category.Tutorial - Extras": {
     "message": "Tutorial - Extras",
-    "description": "The label for category Tutorial - Extras in sidebar tutorialSidebar"
+    "description": "The label for category 'Tutorial - Extras' in sidebar 'tutorialSidebar'"
   }
 }

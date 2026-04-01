@@ -1,10 +1,10 @@
 {
   "title": {
-    "message": "مدونات",
+    "message": "مقالات",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "مدونات",
+    "message": "مقالات",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

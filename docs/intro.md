@@ -13,4 +13,3 @@ Let's discover **My Reports in Some minutes**.
 
 Get started by **Reading My Reports about the projects that I am monitoring**.
 
-
