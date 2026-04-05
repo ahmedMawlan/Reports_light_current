@@ -1,5 +1,5 @@
 ---
-position_de_la_barre_latérale: 1
+sidebar_position: 1
 ---
 
 # Introduction aux rapports

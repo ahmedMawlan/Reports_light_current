@@ -1,72 +1,78 @@
 # Reports of Toukh Central Hospital 
 
-## 📌 بيانات المشروع
-
--   **اسم المشروع:** مشروع أنظمة التيار الخفيف\
--   **الموقع:** مصر\
--   **المالك:** ---\
--   **الاستشاري:** ---\
--   **تاريخ التقرير:** 2025
+## 📌 Project Data
+- **Project Name:** Toukh Hospistal Project 
+-   **Location:** Qalyubia - Egypt
+-   **The owner:** Ministry of Health
+-   **Consultant:** Eng\ Ibrahim Elhelaly
+-   **Report Date:** 2025
 
 ------------------------------------------------------------------------
 
-## 🖼️ لوجو الشركة
+## 🖼️ Company Logo
 
 ![M T S logo](/img/mts.jpeg)
 
 ------------------------------------------------------------------------
 
-## 📑 1. مقدمة
+## 📑 1. Introduction
 
-يهدف هذا التقرير إلى توثيق كافة الأعمال المتعلقة بأنظمة التيار الخفيف
-التي تم تنفيذها في المشروع.
-
-------------------------------------------------------------------------
-
-## 📦 2. نطاق العمل (Scope of Work)
-
-يشمل العمل الأنظمة التالية: - نظام كاميرات المراقبة CCTV\
-- نظام إنذار الحريق Fire Alarm\
-- نظام التحكم في الدخول Access Control\
-- نظام الشبكات Network System\
-- نظام الصوتيات Sound System
+This report aims to document all works related to low-current systems that have been carried out in the project.
 
 ------------------------------------------------------------------------
 
-## 🧰 3. جدول الكميات (BOQ)
+## 📦 2. Scope of Work
+
+The work includes the following systems:
+- CCTV System
+- Fire Alarm System
+- Access Control System
+- Data Network System
+- Public Address System
+- Telecommunications System
+- Nurse Call
+- Access Points
+- Satalite System
+- Audio Systems
+- Queuing System
+- Clock System
+
+------------------------------------------------------------------------
+
+## 🧰 3. Bill of Quantities (BOQ)
 
 ### 🔹 CCTV System
 
-  البند         الكمية       الموديل   الملاحظات
-  ------------- ------------ --------- ----------------
-  كاميرات IP    24           ---       4MP
-  NVR           1            ---       32 Channel
-  POE Switch    2            ---       24 Port
-  كابلات CAT6   حسب الموقع   ---       طول حسب المسار
+| Item       | Quantity | The model     | Notes 
+|------      |-----     |-----          |------ 
+| IP Cameras | 133      | Wisenet - 2MP | A total of 120 cameras have been installed
+| PTZ Camera | 4        | Wisenet - 2MP | A total of 4 cameras have been installed
+| Screen     | 8        |Samsung 52-inch| A total of 8 screen have been installed
+| P c        | 4        |HP - DELL - Wisenet| A total of 4 PC have been installed
+| NVR        | 3        |Dahua Technology| A total of 3 nvr have been installed
+| POE Switch | 6        | Ubiquiti      | A total of 6 POE switch have been installed
+| Server     | 1        |HP - DELL - Milestone| A total of 1 server have been installed
 
-------------------------------------------------------------------------
+
 
 ### 🔹 Fire Alarm System
-
-  البند         الكمية   النوع         الملاحظات
-  ------------- -------- ------------- -----------
-  لوحة إنذار    1        Addressable   ---
-  كواشف دخان    35       Smoke         ---
-  كواشف حرارة   10       Heat          ---
-  أجراس         10       Sounder       ---
-
-------------------------------------------------------------------------
+ 
+| Item            | Quantity | The model     | Notes 
+|------           |-----     |-----          |------ 
+| Alarm Panel     | 1        | HoneyWell - Addressable | A total of 1 panel have been installed
+| Smoke Detectors | 600      | HoneyWell - Addressable | A total of 550 detetectors have been installed
+| Heat Detectors  | 14       | HoneyWell - Addressable | A total of 10 detetectors have been installed
+| Multi Detectors | 18       | HoneyWell - Addressable | A total of 15 detetectors have been installed
+| Bells           | 55       | HoneyWell - Addressable | A total of 50 bells have been installed
 
 ### 🔹 Access Control System
 
-  البند           الكمية   النوع     الملاحظات
-  --------------- -------- --------- -----------
-  Magnetic Lock   10       600 LBS   ---
-  قارئ كروت       10       RFID      ---
-  Exit Button     10       ---       ---
-  Power Supply    10       ---       ---
-
-------------------------------------------------------------------------
+| Item          | Quantity | The model     | Notes 
+|------         |-----     |-----          |------ 
+| Magnetic Lock | 32        | Yali_ebeloc_zkt  | A total of 24 magnetic lock have been installed
+| Card Reader   | 32        | STID - Bosch - HID| A total of 24 reader have been installed
+| Exit Button   | 32        | Yali_ebeloc_zkt | A total of 24 exit button have been installed
+| Power Supply  | 16        | D C 12V | A total of 12 D C have been installed
 
 ### 🔹 Network System
 
@@ -77,7 +83,14 @@
   Switch        4        24 Port   ---
   مقبس بيانات   120      Cat6      ---
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------------
+
+| Item          | Quantity | The model     | Notes 
+|------         |-----     |-----          |------ 
+| Magnetic Lock | 32        | Yali_ebeloc_zkt  | A total of 24 magnetic lock have been installed
+| Card Reader   | 32        | STID - Bosch - HID| A total of 24 reader have been installed
+| Exit Button   | 32        | Yali_ebeloc_zkt | A total of 24 exit button have been installed
+| Power Supply  | 16        | D C 12V | A total of 12 D C have been installed
 
 ### 🔹 Sound System
 
