@@ -11,5 +11,5 @@ Let's discover **My Reports in Some minutes**.
 
 ## Getting Started
 
-Get started by **Reading My Reports about the projects that I am monitoring**.
+Get started by **Reading my reports on the projects I participate in**...
 

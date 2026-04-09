@@ -11,6 +11,6 @@ Découvrons **Mes rapports dans quelques minutes**.
 
 ## Commencer
 
-Commencez par **Lire mes rapports sur les projets que je suis**.
+Commencez par **Lire mes rapports sur les projets que je suis**...
 
 
