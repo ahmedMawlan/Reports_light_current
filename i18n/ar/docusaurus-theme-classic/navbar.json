@@ -11,7 +11,7 @@
     "message": "تقارير",
     "description": "Navbar item with label Reports"
   },
-  "item.label.Blog": {
+  "item.label.Blogs": {
     "message": "مقالات",
     "description": "Navbar item with label Blog"
   },

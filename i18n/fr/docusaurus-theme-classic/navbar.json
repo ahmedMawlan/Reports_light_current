@@ -11,7 +11,7 @@
     "message": "Rapports",
     "description": "Navbar item with label Reports"
   },
-  "item.label.Blog": {
+  "item.label.Blogs": {
     "message": "Blogs",
     "description": "Navbar item with label Blog"
   },

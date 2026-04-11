@@ -30,9 +30,15 @@ function HomepageHeader() {
           </Link>
         </div>
         <div className={styles.buttons}>
-          <Link
+          {/* <Link
             className="button button--secondary button--lg"
             to="/blog"
+            style={{margin: '20px'}}>
+            <Translate>Blogs here, let's Started ⏱️</Translate>
+          </Link> */}
+          <Link
+            className="button button--secondary button--lg"
+            to="/"
             style={{margin: '20px'}}>
             <Translate>Blogs here, let's Started ⏱️</Translate>
           </Link>

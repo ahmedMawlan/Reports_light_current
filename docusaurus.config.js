@@ -8,6 +8,7 @@
 
 
 
+const newLocal = 'img/myicon.jpg';
   // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
   /** @type {import('@docusaurus/types').Config} */
@@ -90,7 +91,7 @@
           title: 'Home',
           logo: {
             alt: 'My Site Logo',
-            src: 'img/myicon.jpg',
+            src: newLocal,
           },
           items: [
             
@@ -100,7 +101,9 @@
               position: 'left',
               label: 'Reports',
             },
-            {to: '/blog', label: 'Blog', position: 'left'},
+            // {to: '/blog', label: 'Blog', position: 'left'},
+            {to: '/', label: 'Blogs', position: 'left'},
+
             {
               href: 'https://elroby-protofolio.netlify.app',
               label: 'Portofolio',
@@ -140,9 +143,13 @@
             {
               title: 'More',
               items: [
+                // {
+                //   label: 'Blogs',
+                //   to: '/blog',
+                // },
                 {
-                  label: 'Blog',
-                  to: '/blog',
+                  label: 'Blogs',
+                  to: '/',
                 },
                 {
                   label: 'Portofolio',

@@ -23,7 +23,7 @@
     "message": "فيسبوك",
     "description": "The label of footer link with label=Facebook linking to https://www.facebook.com/ahmed.ramadan.828943?mibextid=rS40aB7S9Ucbxw6v"
   },
-  "link.item.label.Blog": {
+  "link.item.label.Blogs": {
     "message": "مقالات",
     "description": "The label of footer link with label=Blog linking to /blog"
   },
